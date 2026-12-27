@@ -1,0 +1,14 @@
+model,strategy,feature,calls,total_tokens_in,total_tokens_out,mean_tokens_in_per_call,mean_tokens_out_per_call,counts_cover
+Sonnet 4.6,ZS,abstract,108717,82673846,5148490,760.5,47.4,all calls
+Sonnet 4.6,CoT,abstract,108717,88283748,36643122,812.1,337.1,all calls
+Sonnet 4.6,FS-3,abstract,1087170,2097646893,45179799,1929.5,41.6,all calls
+GLM-5,ZS,abstract,108717,71234662,312344,655.2,2.9,all calls
+GLM-5,CoT,abstract,108717,76344361,38863057,702.2,357.5,stage 1 (reasoning) only
+GLM-5,FS-3,abstract,1087170,1864916504,3136700,1715.4,2.9,all calls
+Kimi K2.5,ZS,abstract,108717,72051992,352727,662.7,3.2,all calls
+Kimi K2.5,CoT,abstract,108717,77161691,58128623,709.7,534.7,stage 1 (reasoning) only
+Kimi K2.5,FS-3,abstract,1087170,1875571777,3116244,1725.2,2.9,all calls
+Mistral L3,ZS,abstract,108717,69646754,340825,640.6,3.1,all calls
+Mistral L3,CoT,abstract,108717,74973887,38035865,689.6,349.9,stage 1 (reasoning) only
+Mistral L3,FS-3,abstract,1087170,1836794504,3845111,1689.5,3.5,all calls
+Kimi K2.5,ZS,title,108180,39773525,311618,367.7,2.9,all calls

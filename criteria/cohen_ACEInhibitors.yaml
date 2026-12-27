@@ -1,0 +1,11 @@
+topic: "Systematic review of ACE inhibitor drug class efficacy for cardiovascular treatment"
+inclusion:
+  - "Reports primary clinical data (e.g., randomized controlled trial, cohort study, case-control study) on ACE inhibitor use in humans"
+  - "Evaluates efficacy, safety, or comparative effectiveness of one or more ACE inhibitors (e.g., enalapril, lisinopril, ramipril, captopril)"
+  - "Focuses on cardiovascular indications such as hypertension, heart failure, or post-myocardial infarction management"
+  - "Published in a peer-reviewed journal with original patient-level or aggregate clinical outcome data"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, letters, or opinion pieces without original clinical data"
+  - "Studies focused on drugs outside the ACE inhibitor class (e.g., ARBs only, calcium channel blockers only) with no ACE inhibitor comparison arm"
+  - "Animal studies, in vitro experiments, or pharmacokinetic-only studies without clinical efficacy endpoints"
+  - "Case reports involving fewer than 10 patients or studies lacking structured outcome measures"

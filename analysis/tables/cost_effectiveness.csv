@@ -1,0 +1,13 @@
+Classifier,$/1K papers (deployment),$/1K papers (experimental),Mean WSS@95%
+Sonnet 4.6 (ZS),2.99,2.99,0.461
+Sonnet 4.6 (CoT),7.49,7.49,0.450
+Sonnet 4.6 (FS-3),6.41,64.12,0.454
+GLM-5 (ZS),0.66,0.66,0.375
+GLM-5 (CoT),2.87,2.87,0.299
+GLM-5 (FS-3),1.72,17.25,0.381
+Kimi K2.5 (ZS),0.41,0.41,0.442
+Kimi K2.5 (CoT),2.76,2.76,0.264
+Kimi K2.5 (FS-3),1.04,10.44,0.441
+Mistral L3 (ZS),0.33,0.33,0.422
+Mistral L3 (CoT),1.37,1.37,0.205
+Mistral L3 (FS-3),0.85,8.50,0.421

@@ -1,0 +1,11 @@
+topic: "Systematic review of antihistamine drug class efficacy"
+inclusion:
+  - "Reports primary clinical data on the use of antihistamine drugs (H1 or H2 receptor antagonists) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness of antihistamines for allergic conditions (e.g., allergic rhinitis, urticaria, conjunctivitis)"
+  - "Study design includes randomized controlled trials, crossover studies, or prospective clinical trials"
+  - "Reports measurable clinical outcomes such as symptom scores, quality of life measures, or adverse event rates"
+exclusion:
+  - "Reviews, editorials, letters, or opinion pieces without original clinical data"
+  - "Studies focused on non-antihistamine allergy treatments (e.g., corticosteroids alone, immunotherapy alone) with no antihistamine arm"
+  - "Animal or in vitro studies without human clinical data"
+  - "Studies using antihistamines solely as pre-medication or adjuncts for non-allergic indications (e.g., anesthesia, chemotherapy-induced nausea)"

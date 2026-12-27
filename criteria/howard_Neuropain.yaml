@@ -1,0 +1,12 @@
+topic: "Systematic review of neuropathic pain treatments (CAMARADES)"
+inclusion:
+  - "Reports primary data from controlled animal studies on pharmacological or non-pharmacological interventions for neuropathic pain"
+  - "Uses established neuropathic pain models (e.g., chronic constriction injury, spinal nerve ligation, streptozotocin-induced diabetic neuropathy, chemotherapy-induced neuropathy)"
+  - "Reports quantifiable pain-related outcome measures such as mechanical allodynia thresholds, thermal hyperalgesia, or behavioral pain scores"
+  - "Evaluates analgesic efficacy of specific interventions with appropriate control groups"
+exclusion:
+  - "Reviews, editorials, commentaries, or meta-analyses without new primary experimental data"
+  - "Studies on acute nociceptive or inflammatory pain models (e.g., formalin test, carrageenan) without a neuropathic pain component"
+  - "Human clinical trials or epidemiological studies (this review focuses on preclinical animal evidence)"
+  - "Studies reporting only molecular or electrophysiological endpoints without behavioral pain outcome measures"
+  - "In vitro cell culture studies without in vivo neuropathic pain model data"

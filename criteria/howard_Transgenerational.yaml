@@ -1,0 +1,12 @@
+topic: "Systematic review of transgenerational epigenetic inheritance of health effects"
+inclusion:
+  - "Reports primary data on transgenerational inheritance of health effects through epigenetic mechanisms (DNA methylation, histone modifications, non-coding RNAs) across at least two generations"
+  - "Examines exposure in the F0 generation and health outcomes in the F2 or later unexposed generations, or equivalent multigenerational study design"
+  - "Includes animal studies or human epidemiological studies investigating inherited phenotypic changes not explained by direct exposure or genetic mutation"
+  - "Reports measurable epigenetic markers or health outcomes (e.g., disease incidence, organ function, behavioral changes, reproductive endpoints) in descendant generations"
+exclusion:
+  - "Reviews, editorials, commentaries, or theoretical frameworks without original experimental or epidemiological data"
+  - "Studies limited to intergenerational effects (F0 to F1 only) without data on the F2 or later generations"
+  - "Studies on purely genetic (Mendelian) inheritance without epigenetic mechanisms"
+  - "In vitro cell line studies without in vivo transgenerational evidence"
+  - "Studies on epigenetic changes within a single generation without transgenerational transmission data"

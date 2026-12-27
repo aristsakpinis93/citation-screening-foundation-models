@@ -1,0 +1,11 @@
+topic: "Systematic review of skeletal muscle relaxant drug class efficacy"
+inclusion:
+  - "Reports primary clinical data on skeletal muscle relaxants (e.g., cyclobenzaprine, tizanidine, baclofen, methocarbamol, carisoprodol, dantrolene) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for musculoskeletal conditions such as muscle spasm, spasticity, or low back pain"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as pain relief, muscle tone improvement, functional status, or adverse events"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused on neuromuscular blocking agents used in anesthesia or surgical settings rather than therapeutic muscle relaxation"
+  - "Animal studies, in vitro studies, or pharmacokinetic studies without clinical efficacy endpoints"
+  - "Studies on non-muscle-relaxant drugs for musculoskeletal pain (e.g., NSAIDs only, opioids only) with no muscle relaxant arm"

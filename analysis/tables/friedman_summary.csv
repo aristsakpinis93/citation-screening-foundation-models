@@ -1,0 +1,5 @@
+Comparison,Metric,Chi-squared,p-value,Significant,CD
+core6,WSS@95%,23.50,2.71e-04,Yes,1.686
+full14_cohen,WSS@95%,60.66,4.01e-08,Yes,5.123
+core6,AWSS@95%,19.71,1.41e-03,Yes,1.730
+core6,nWSS@95%,19.71,1.41e-03,Yes,1.730

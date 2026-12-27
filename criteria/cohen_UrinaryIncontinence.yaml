@@ -1,0 +1,12 @@
+topic: "Systematic review of drug treatments for urinary incontinence"
+inclusion:
+  - "Reports primary clinical data on pharmacological treatments for urinary incontinence (e.g., oxybutynin, tolterodine, solifenacin, mirabegron, duloxetine) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for overactive bladder, stress incontinence, or mixed urinary incontinence"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as incontinence episode frequency, voiding diary results, pad usage, or quality of life scores"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused exclusively on non-pharmacological treatments (e.g., pelvic floor exercises, surgical interventions) with no drug treatment arm"
+  - "Animal studies, in vitro bladder tissue studies, or pharmacokinetic studies without clinical incontinence outcomes"
+  - "Studies on urinary retention or other urological conditions unrelated to incontinence"
+  - "Case reports with fewer than 10 patients"

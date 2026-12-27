@@ -1,0 +1,62 @@
+# Model registry for citation screening experiments
+# aa_score: Artificial Analysis Intelligence Index, NON-REASONING configuration (as evaluated), from the
+# archived leaderboard of 2026-04-07
+# (https://web.archive.org/web/20260407003921/https://artificialanalysis.ai/leaderboards/models).
+# Prices: Bedrock US regions, archived pricing page of 2026-04-07
+# (https://web.archive.org/web/20260407024906/https://aws.amazon.com/bedrock/pricing/); GPT models
+# (listed for comparison, not evaluated): archived OpenAI pricing page of 2026-04-09
+# (https://web.archive.org/web/20260409123627/https://openai.com/api/pricing/).
+# Model IDs use US inference profile IDs (us.*) where required by Bedrock
+
+models:
+  gpt_54:
+    model_id: "gpt-5.4"
+    provider: openai
+    aa_score: 35
+    price_per_m_input: 2.50
+    price_per_m_output: 15.00
+    supports_logprobs: true
+
+  claude_sonnet_46:
+    model_id: "us.anthropic.claude-sonnet-4-6"
+    provider: bedrock
+    aa_score: 44
+    price_per_m_input: 3.0
+    price_per_m_output: 15.0
+    region: us-east-1
+    supports_logprobs: false
+
+  glm_5:
+    model_id: "zai.glm-5"
+    provider: bedrock
+    aa_score: 41
+    price_per_m_input: 1.00
+    price_per_m_output: 3.20
+    region: us-east-1
+    supports_logprobs: true
+
+  gpt_54_mini:
+    model_id: "gpt-5.4-mini"
+    provider: openai
+    aa_score: 23
+    price_per_m_input: 0.75
+    price_per_m_output: 4.50
+    supports_logprobs: true
+
+  kimi_k25:
+    model_id: "moonshotai.kimi-k2.5"
+    provider: bedrock
+    aa_score: 37
+    price_per_m_input: 0.60
+    price_per_m_output: 3.00
+    region: us-east-1
+    supports_logprobs: true
+
+  mistral_large_3:
+    model_id: "mistral.mistral-large-3-675b-instruct"
+    provider: bedrock
+    aa_score: 23
+    price_per_m_input: 0.50
+    price_per_m_output: 1.50
+    region: us-east-1
+    supports_logprobs: true

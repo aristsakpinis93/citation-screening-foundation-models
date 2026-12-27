@@ -1,0 +1,12 @@
+topic: "Systematic review of oral hypoglycemic agent efficacy for diabetes management"
+inclusion:
+  - "Reports primary clinical data on oral hypoglycemic agents (e.g., metformin, sulfonylureas, thiazolidinediones, DPP-4 inhibitors, SGLT2 inhibitors) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for glycemic control in type 2 diabetes"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as HbA1c reduction, fasting glucose levels, hypoglycemic episodes, or cardiovascular events"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused exclusively on insulin therapy or injectable agents (e.g., GLP-1 receptor agonists) without an oral hypoglycemic arm"
+  - "Animal studies, in vitro studies, or pharmacokinetic studies without clinical glycemic outcomes"
+  - "Studies on type 1 diabetes or gestational diabetes without a type 2 diabetes subgroup analysis"
+  - "Case reports with fewer than 10 patients"

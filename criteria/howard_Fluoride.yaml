@@ -1,0 +1,12 @@
+topic: "Systematic review of fluoride exposure and developmental neurotoxicity"
+inclusion:
+  - "Reports primary data on the association between fluoride exposure and neurodevelopmental outcomes (e.g., IQ, cognitive function, learning, memory, neurobehavioral development)"
+  - "Includes epidemiological studies in human populations (especially children) or animal toxicology studies examining neurotoxic effects of fluoride"
+  - "Reports quantifiable fluoride exposure measures (e.g., water fluoride levels, urinary fluoride, bone/dental fluoride) and neurodevelopmental outcome assessments"
+  - "Study design includes cohort, case-control, cross-sectional, or controlled animal experiments with neurological endpoints"
+exclusion:
+  - "Reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies on dental fluorosis or skeletal fluorosis without neurodevelopmental endpoints"
+  - "Studies focused solely on fluoride benefits for caries prevention without neurotoxicity assessment"
+  - "In vitro neuronal cell studies without supporting in vivo or epidemiological neurodevelopmental data"
+  - "Studies on fluoride compounds used in industrial or pharmaceutical contexts unrelated to environmental or drinking water exposure"

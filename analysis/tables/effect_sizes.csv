@@ -1,0 +1,9 @@
+Comparison,Mean diff,Cohen's d,d magnitude,Cliff's delta
+Sonnet 4.6 (ZS) vs SciBERT-A,+0.009,+0.056,negligible,+0.025
+Sonnet 4.6 (ZS) vs BGE-large-A,+0.107,+0.508,medium,+0.265
+Kimi K2.5 (ZS) vs SciBERT-A,-0.010,-0.063,negligible,-0.015
+GLM-5 (ZS) vs SciBERT-A,-0.077,-0.482,small,-0.200
+Sonnet 4.6 ZS vs CoT,+0.011,+0.280,small,+0.030
+GLM-5 ZS vs CoT,+0.076,+0.679,medium,+0.230
+Kimi K2.5 ZS vs CoT,+0.178,+0.803,large,+0.415
+Mistral L3 ZS vs CoT,+0.217,+0.987,large,+0.530

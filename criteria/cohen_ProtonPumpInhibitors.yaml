@@ -1,0 +1,11 @@
+topic: "Systematic review of proton pump inhibitor drug class efficacy"
+inclusion:
+  - "Reports primary clinical data on proton pump inhibitors (e.g., omeprazole, esomeprazole, lansoprazole, pantoprazole, rabeprazole) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for acid-related gastrointestinal conditions (e.g., GERD, peptic ulcer, H. pylori eradication)"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as symptom relief, endoscopic healing rates, H. pylori eradication rates, or adverse events"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused on H2 receptor antagonists or antacids without a proton pump inhibitor arm"
+  - "Animal studies, in vitro acid secretion studies, or pharmacokinetic studies without clinical efficacy endpoints"
+  - "Case reports with fewer than 10 patients"

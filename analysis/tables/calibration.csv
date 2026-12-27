@@ -1,0 +1,5 @@
+Model (ZS),Train-calibrated recall,Recall min (dataset mean),Recall max (dataset mean),Work-saved loss vs oracle (pp),Work saved transferred,Work saved oracle,Datasets below 95% recall
+Claude Sonnet 4.6,93.6,81.2,98.8,4.0,41.2,45.2,11/20
+GLM-5,92.1,79.8,95.0,4.5,34.8,39.4,20/20
+Kimi K2.5,91.9,83.2,94.9,4.7,41.4,46.0,20/20
+Mistral Large 3,91.9,82.9,95.0,4.9,39.2,44.1,20/20

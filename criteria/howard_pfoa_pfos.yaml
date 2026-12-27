@@ -1,0 +1,12 @@
+topic: "Systematic review of PFOA/PFOS (perfluorinated compounds) exposure and health effects"
+inclusion:
+  - "Reports primary data on the association between PFOA (perfluorooctanoic acid) or PFOS (perfluorooctane sulfonate) exposure and health outcomes in humans or animal models"
+  - "Evaluates health endpoints such as immunotoxicity, hepatotoxicity, reproductive/developmental effects, thyroid disruption, cancer risk, or metabolic outcomes related to PFOA/PFOS"
+  - "Includes epidemiological studies (cohort, case-control, cross-sectional) or controlled animal toxicology studies with PFOA/PFOS exposure measurement"
+  - "Reports quantifiable exposure data (e.g., serum PFOA/PFOS concentrations, drinking water levels, occupational exposure) and health outcome measures"
+exclusion:
+  - "Reviews, editorials, commentaries, or risk assessment documents without original exposure-outcome data"
+  - "Studies focused exclusively on environmental contamination, water treatment, or analytical detection methods without health endpoints"
+  - "Studies on other per- and polyfluoroalkyl substances (PFAS) without specific PFOA or PFOS exposure data"
+  - "In vitro cell culture studies without accompanying in vivo or epidemiological health outcome data"
+  - "Studies on PFOA/PFOS environmental fate, bioaccumulation, or pharmacokinetics without linking to health effects"

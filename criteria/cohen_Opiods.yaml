@@ -1,0 +1,12 @@
+topic: "Systematic review of opioid medication efficacy"
+inclusion:
+  - "Reports primary clinical data on opioid analgesics (e.g., morphine, oxycodone, fentanyl, hydrocodone, codeine, tramadol) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for acute or chronic pain management"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as pain relief scores, functional status, adverse events, or dependency-related measures"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused exclusively on opioid addiction treatment (e.g., methadone maintenance for substance use disorder) without pain management endpoints"
+  - "Animal studies, in vitro receptor binding studies, or pharmacokinetic studies without clinical pain outcomes"
+  - "Studies on non-opioid analgesics with no opioid comparison arm"
+  - "Case reports with fewer than 10 patients"

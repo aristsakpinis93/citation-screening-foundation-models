@@ -1,0 +1,11 @@
+topic: "Systematic review of atypical antipsychotic medication efficacy"
+inclusion:
+  - "Reports primary clinical data on atypical (second-generation) antipsychotic medications (e.g., olanzapine, risperidone, quetiapine, aripiprazole, clozapine)"
+  - "Evaluates efficacy, safety, tolerability, or comparative effectiveness for psychiatric indications such as schizophrenia, bipolar disorder, or psychosis"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or large prospective observational study"
+  - "Reports clinical outcome measures such as symptom rating scales (PANSS, BPRS), relapse rates, or adverse effect profiles"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused exclusively on typical (first-generation) antipsychotics without an atypical antipsychotic comparison arm"
+  - "Animal studies, in vitro receptor binding studies, or pharmacokinetic studies without clinical efficacy endpoints"
+  - "Case reports with fewer than 10 patients"

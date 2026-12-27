@@ -1,0 +1,12 @@
+topic: "Systematic review of estrogen therapy efficacy"
+inclusion:
+  - "Reports primary clinical data on estrogen therapy (e.g., conjugated estrogens, estradiol, ethinyl estradiol) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness of estrogen for indications such as menopausal symptoms, hormone replacement therapy, or osteoporosis prevention"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as symptom relief, bone density changes, cardiovascular events, or cancer risk"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or letters without original clinical data"
+  - "Studies focused exclusively on combined oral contraceptives or selective estrogen receptor modulators (SERMs) without an estrogen-only arm"
+  - "Animal studies, in vitro receptor studies, or pharmacokinetic studies without clinical endpoints"
+  - "Studies on endocrine disruptors or environmental estrogens not used as therapeutic agents"
+  - "Case reports with fewer than 10 patients"

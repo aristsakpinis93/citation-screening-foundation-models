@@ -1,0 +1,11 @@
+topic: "Systematic review of beta-blocker drug class efficacy for cardiovascular conditions"
+inclusion:
+  - "Reports primary clinical data on beta-adrenergic blocking agents (e.g., metoprolol, atenolol, propranolol, carvedilol, bisoprolol) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for cardiovascular indications such as hypertension, heart failure, arrhythmias, or post-MI prophylaxis"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study with clinical endpoints"
+  - "Reports measurable cardiovascular outcomes (e.g., blood pressure reduction, mortality, hospitalization rates, heart rate control)"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or letters without original clinical data"
+  - "Studies focused on non-cardiovascular uses of beta-blockers (e.g., performance anxiety, migraine prophylaxis) without cardiovascular endpoints"
+  - "Animal studies, in vitro experiments, or pharmacokinetic-only studies"
+  - "Studies on drug classes other than beta-blockers with no beta-blocker comparison arm"

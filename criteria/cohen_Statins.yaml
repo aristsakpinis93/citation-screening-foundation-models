@@ -1,0 +1,11 @@
+topic: "Systematic review of statin drug class efficacy for cholesterol management"
+inclusion:
+  - "Reports primary clinical data on statin drugs (e.g., atorvastatin, simvastatin, rosuvastatin, pravastatin, lovastatin, fluvastatin) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for lipid lowering or cardiovascular risk reduction"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study with clinical endpoints"
+  - "Reports clinical outcomes such as LDL cholesterol reduction, cardiovascular event rates, mortality, or adverse effects (e.g., myopathy, liver toxicity)"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused on non-statin lipid-lowering agents (e.g., fibrates only, ezetimibe only, PCSK9 inhibitors only) with no statin arm"
+  - "Animal studies, in vitro HMG-CoA reductase inhibition studies, or pharmacokinetic studies without clinical outcomes"
+  - "Case reports with fewer than 10 patients or studies lacking structured lipid or cardiovascular outcome measures"

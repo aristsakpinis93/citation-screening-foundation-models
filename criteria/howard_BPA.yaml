@@ -1,0 +1,12 @@
+topic: "Systematic review of bisphenol A (BPA) exposure and health effects"
+inclusion:
+  - "Reports primary data on the association between bisphenol A (BPA) exposure and health outcomes in humans or animal models"
+  - "Evaluates endpoints related to reproductive toxicity, developmental effects, endocrine disruption, metabolic disorders, or neurobehavioral effects of BPA"
+  - "Includes epidemiological studies (cohort, case-control, cross-sectional) or controlled animal toxicology studies with BPA exposure assessment"
+  - "Reports measurable exposure metrics (e.g., urinary BPA levels, serum concentrations, dietary intake estimates) and quantifiable health outcomes"
+exclusion:
+  - "Reviews, editorials, commentaries, or policy documents without original exposure-outcome data"
+  - "Studies focused exclusively on BPA environmental fate, degradation, or analytical method development without health outcome assessment"
+  - "Studies on bisphenol analogues (BPS, BPF) without BPA exposure data"
+  - "In vitro cell culture studies without supporting in vivo or epidemiological data on health effects"
+  - "Studies on BPA in food packaging or migration kinetics without linking to biological exposure or health endpoints"

@@ -1,0 +1,11 @@
+topic: "Systematic review of drug treatments for attention deficit hyperactivity disorder (ADHD)"
+inclusion:
+  - "Reports primary clinical data on pharmacological treatment of ADHD in children, adolescents, or adults"
+  - "Evaluates efficacy, safety, or comparative effectiveness of ADHD medications (e.g., methylphenidate, amphetamines, atomoxetine, guanfacine)"
+  - "Uses validated ADHD outcome measures or symptom rating scales"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies exclusively examining non-pharmacological interventions (e.g., behavioral therapy alone, neurofeedback) without a drug treatment arm"
+  - "Animal studies or preclinical pharmacological investigations"
+  - "Studies focused on conditions other than ADHD even if the same drug class is used (e.g., narcolepsy, depression)"

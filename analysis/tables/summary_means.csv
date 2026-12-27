@@ -1,0 +1,43 @@
+Metric,Classifier,n datasets (common),Mean (common set),Mean (all 20)
+WSS@95%,Sonnet 4.6 (ZS),20,46.1,46.1
+WSS@95%,Sonnet 4.6 (CoT),20,45.0,45.0
+WSS@95%,Sonnet 4.6 (FS-3),20,45.4,45.4
+WSS@95%,GLM-5 (ZS),20,37.5,37.5
+WSS@95%,GLM-5 (CoT),20,29.9,29.9
+WSS@95%,GLM-5 (FS-3),20,38.1,38.1
+WSS@95%,Kimi K2.5 (ZS),20,44.2,44.2
+WSS@95%,Kimi K2.5 (CoT),20,26.4,26.4
+WSS@95%,Kimi K2.5 (FS-3),20,44.1,44.1
+WSS@95%,Mistral L3 (ZS),20,42.2,42.2
+WSS@95%,Mistral L3 (CoT),20,20.5,20.5
+WSS@95%,Mistral L3 (FS-3),20,42.1,42.1
+WSS@95%,SciBERT-A,20,45.2,45.2
+WSS@95%,BGE-large-A,20,35.4,35.4
+AWSS@95%,Sonnet 4.6 (ZS),19,47.9,49.1
+AWSS@95%,Sonnet 4.6 (CoT),19,46.6,47.9
+AWSS@95%,Sonnet 4.6 (FS-3),19,47.2,48.4
+AWSS@95%,GLM-5 (ZS),19,38.5,40.0
+AWSS@95%,GLM-5 (CoT),19,31.7,31.9
+AWSS@95%,GLM-5 (FS-3),19,39.3,40.6
+AWSS@95%,Kimi K2.5 (ZS),19,45.5,47.0
+AWSS@95%,Kimi K2.5 (CoT),19,28.5,28.5
+AWSS@95%,Kimi K2.5 (FS-3),19,45.3,46.9
+AWSS@95%,Mistral L3 (ZS),19,43.5,44.8
+AWSS@95%,Mistral L3 (CoT),19,22.8,22.0
+AWSS@95%,Mistral L3 (FS-3),19,43.5,44.8
+AWSS@95%,SciBERT-A,19,46.0,48.0
+AWSS@95%,BGE-large-A,19,37.3,n/a
+nWSS@95%,Sonnet 4.6 (ZS),19,53.0,54.2
+nWSS@95%,Sonnet 4.6 (CoT),19,51.7,53.0
+nWSS@95%,Sonnet 4.6 (FS-3),19,52.4,53.5
+nWSS@95%,GLM-5 (ZS),19,43.6,45.1
+nWSS@95%,GLM-5 (CoT),19,36.8,37.0
+nWSS@95%,GLM-5 (FS-3),19,44.4,45.8
+nWSS@95%,Kimi K2.5 (ZS),19,50.7,52.1
+nWSS@95%,Kimi K2.5 (CoT),19,33.6,33.6
+nWSS@95%,Kimi K2.5 (FS-3),19,50.4,52.1
+nWSS@95%,Mistral L3 (ZS),19,48.7,49.9
+nWSS@95%,Mistral L3 (CoT),19,27.9,27.2
+nWSS@95%,Mistral L3 (FS-3),19,48.6,49.9
+nWSS@95%,SciBERT-A,19,51.1,53.1
+nWSS@95%,BGE-large-A,19,42.4,n/a

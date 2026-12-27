@@ -1,0 +1,21 @@
+dataset,best_llm,best_llm_wss,best_llm_ties,best_encoder,best_encoder_wss,delta_pp,winner
+Transgenerational,Sonnet FS-3,64.0,Kimi FS-3,SciBERT-A,34.3,29.7,LLM
+ADHD,GLM-5 CoT,83.6,,SciBERT-A,55.0,28.6,LLM
+Estrogens,Sonnet CoT,47.7,,BGE-A,30.3,17.4,LLM
+Antihistamines,Kimi ZS,34.4,,BGE-A,18.4,16.0,LLM
+SkeletalMuscleRelaxants,Sonnet ZS,53.4,,SciBERT-A,43.2,10.2,LLM
+NSAIDs,Sonnet FS-3,61.1,,SciBERT-A,53.6,7.5,LLM
+Statins,Sonnet CoT,39.4,,SciBERT-A,32.5,6.9,LLM
+Triptans,Sonnet CoT,50.3,,BGE-A,45.0,5.3,LLM
+OralHypoglycemics,Sonnet ZS,14.2,,SciBERT-A,12.0,2.2,LLM
+AtypicalAntipsychotics,Sonnet FS-3,25.7,,SciBERT-A,24.4,1.3,LLM
+PFOA_PFOS,Kimi FS-3,81.1,,SciBERT-A,82.8,-1.7,Encoder
+Fluoride,Mistral ZS,90.6,,SciBERT-A,93.5,-2.9,Encoder
+ACEInhibitors,Kimi ZS,70.2,,SciBERT-A,73.4,-3.2,Encoder
+ProtonPumpInhibitors,Sonnet ZS,22.4,,SciBERT-A,26.4,-4.0,Encoder
+Neuropain,Kimi FS-3,64.6,,SciBERT-A,70.5,-5.9,Encoder
+CalciumChannelBlockers,Kimi ZS,20.1,,SciBERT-A,32.3,-12.2,Encoder
+BetaBlockers,Sonnet ZS,23.5,,BGE-A,37.6,-14.1,Encoder
+BPA,Kimi ZS,65.5,,SciBERT-A,82.5,-17.0,Encoder
+Opiods,Sonnet ZS,39.9,,BGE-A,62.3,-22.4,Encoder
+UrinaryIncontinence,Kimi CoT,15.9,,SciBERT-A,47.0,-31.1,Encoder

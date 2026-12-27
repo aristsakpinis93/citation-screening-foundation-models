@@ -1,0 +1,4 @@
+Metric,n datasets,Sonnet 4.6 ZS,SciBERT-A,Wilcoxon p (Holm),Cohen's d,d magnitude
+WSS@95%,20,46.1,45.2,1.000,+0.056,negligible
+AWSS@95%,19,47.9,46.0,1.000,+0.104,negligible
+nWSS@95%,19,53.0,51.1,1.000,+0.105,negligible

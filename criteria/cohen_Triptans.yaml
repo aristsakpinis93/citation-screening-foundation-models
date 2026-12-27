@@ -1,0 +1,12 @@
+topic: "Systematic review of triptan drug class efficacy for migraine treatment"
+inclusion:
+  - "Reports primary clinical data on triptan medications (e.g., sumatriptan, rizatriptan, zolmitriptan, eletriptan, naratriptan, almotriptan, frovatriptan) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for acute migraine treatment"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study"
+  - "Reports clinical outcomes such as headache relief at 2 hours, pain-free response, recurrence rates, or adverse events"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused on migraine prevention or prophylaxis rather than acute treatment, unless triptans are used in the acute arm"
+  - "Studies on non-triptan acute migraine treatments (e.g., NSAIDs only, ergotamines only) with no triptan comparison arm"
+  - "Animal studies, in vitro serotonin receptor studies, or pharmacokinetic studies without clinical migraine outcomes"
+  - "Case reports with fewer than 10 patients"

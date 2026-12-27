@@ -1,0 +1,11 @@
+topic: "Systematic review of calcium channel blocker drug class efficacy"
+inclusion:
+  - "Reports primary clinical data on calcium channel blockers (e.g., amlodipine, nifedipine, diltiazem, verapamil, felodipine) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for cardiovascular indications such as hypertension, angina, or arrhythmias"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or large prospective observational study"
+  - "Reports clinical cardiovascular outcomes such as blood pressure control, angina frequency, mortality, or adverse event rates"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused on drugs outside the calcium channel blocker class with no calcium channel blocker arm"
+  - "Animal studies, in vitro electrophysiology studies, or pharmacokinetic studies without clinical efficacy endpoints"
+  - "Case reports with fewer than 10 patients or studies without structured clinical outcome measures"

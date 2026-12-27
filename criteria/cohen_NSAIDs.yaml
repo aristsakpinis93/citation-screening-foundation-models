@@ -1,0 +1,11 @@
+topic: "Systematic review of non-steroidal anti-inflammatory drug (NSAID) class efficacy"
+inclusion:
+  - "Reports primary clinical data on NSAIDs (e.g., ibuprofen, naproxen, diclofenac, celecoxib, indomethacin) in human subjects"
+  - "Evaluates efficacy, safety, or comparative effectiveness for pain, inflammation, or fever management"
+  - "Study design is a randomized controlled trial, controlled clinical trial, or prospective cohort study with clinical endpoints"
+  - "Reports measurable outcomes such as pain scores, functional improvement, gastrointestinal adverse events, or cardiovascular risk"
+exclusion:
+  - "Narrative reviews, editorials, commentaries, or meta-analyses without new primary data"
+  - "Studies focused on non-NSAID analgesics (e.g., opioids only, acetaminophen only) with no NSAID comparison arm"
+  - "Animal studies, in vitro COX inhibition studies, or pharmacokinetic studies without clinical efficacy endpoints"
+  - "Studies on aspirin used solely for antiplatelet cardiovascular prophylaxis rather than anti-inflammatory indications"

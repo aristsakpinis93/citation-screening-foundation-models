@@ -1,0 +1,85 @@
+# Dataset registry for citation screening experiments
+# 15 Cohen drug review benchmark + 5 SWIFT/Howard benchmark datasets
+
+datasets:
+  # SWIFT benchmark (Howard et al., 2016) — larger datasets
+  BPA:
+    hf_path: "aristsakpinis/howard-bpa-clean"
+    benchmark: swift
+
+  PFOA/PFOS:
+    hf_path: "aristsakpinis/howard-pfos-pfoa-clean"
+    benchmark: swift
+
+  Transgenerational:
+    hf_path: "aristsakpinis/howard-transgenerational-clean"
+    benchmark: swift
+
+  Fluoride:
+    hf_path: "aristsakpinis/howard-flouroide-clean"
+    benchmark: swift
+
+  Neuropain:
+    hf_path: "aristsakpinis/howard-neuropathic-pain-clean"
+    benchmark: swift
+
+  # Cohen drug review benchmark (Cohen et al., 2006) — smaller datasets
+  ACEInhibitors:
+    hf_path: "aristsakpinis/cohen-aceinhibitors-clean"
+    benchmark: cohen
+
+  ADHD:
+    hf_path: "aristsakpinis/cohen-adhd-clean"
+    benchmark: cohen
+
+  Antihistamines:
+    hf_path: "aristsakpinis/cohen-antihistamines-clean"
+    benchmark: cohen
+
+  AtypicalAntipsychotics:
+    hf_path: "aristsakpinis/cohen-atypicalantipsychotics-clean"
+    benchmark: cohen
+
+  BetaBlockers:
+    hf_path: "aristsakpinis/cohen-betablockers-clean"
+    benchmark: cohen
+
+  CalciumChannelBlockers:
+    hf_path: "aristsakpinis/cohen-calciumchannelblockers-clean"
+    benchmark: cohen
+
+  Estrogens:
+    hf_path: "aristsakpinis/cohen-estrogens-clean"
+    benchmark: cohen
+
+  NSAIDs:
+    hf_path: "aristsakpinis/cohen-nsaids-clean"
+    benchmark: cohen
+
+  Opiods:
+    hf_path: "aristsakpinis/cohen-opiods-clean"
+    benchmark: cohen
+
+  OralHypoglycemics:
+    hf_path: "aristsakpinis/cohen-oralhypoglycemics-clean"
+    benchmark: cohen
+
+  ProtonPumpInhibitors:
+    hf_path: "aristsakpinis/cohen-protonpumpinhibitors-clean"
+    benchmark: cohen
+
+  SkeletalMuscleRelaxants:
+    hf_path: "aristsakpinis/cohen-skeletalmusclerelaxants-clean"
+    benchmark: cohen
+
+  Statins:
+    hf_path: "aristsakpinis/cohen-statins-clean"
+    benchmark: cohen
+
+  Triptans:
+    hf_path: "aristsakpinis/cohen-triptans-clean"
+    benchmark: cohen
+
+  UrinaryIncontinence:
+    hf_path: "aristsakpinis/cohen-urinaryincontinence-clean"
+    benchmark: cohen

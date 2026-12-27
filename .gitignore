@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/
+.env
+results_logprob/
+results_cot1024/

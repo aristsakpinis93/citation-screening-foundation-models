@@ -1,0 +1,13 @@
+Model (ZS),Threshold rule,Mean recall (%),Min dataset recall (%),Datasets with mean recall >= 95%,Folds with recall >= 95%,Mean work saved at achieved recall (%),"Mean work saved, folds with a valid threshold (%)",Folds with no valid threshold (screen all)
+Claude Sonnet 4.6,plug-in,93.6,81.2,9/20,266/400,41.2,41.2,
+Claude Sonnet 4.6,conformal E[recall]>=95%,97.5,94.9,19/20,346/400,28.0,37.3,100/400
+Claude Sonnet 4.6,tolerance P(recall>=95%)>=90%,99.4,96.4,20/20,392/400,11.1,31.7,260/400
+GLM-5,plug-in,92.1,79.8,0/20,200/400,34.8,34.8,
+GLM-5,conformal E[recall]>=95%,96.6,94.5,16/20,300/400,24.0,32.0,100/400
+GLM-5,tolerance P(recall>=95%)>=90%,99.2,95.6,20/20,387/400,9.9,28.3,260/400
+Kimi K2.5,plug-in,91.9,83.2,0/20,200/400,41.4,41.4,
+Kimi K2.5,conformal E[recall]>=95%,96.5,94.1,16/20,302/400,29.6,39.4,100/400
+Kimi K2.5,tolerance P(recall>=95%)>=90%,99.2,95.6,20/20,382/400,14.0,40.1,260/400
+Mistral Large 3,plug-in,91.9,82.9,0/20,200/400,39.2,39.2,
+Mistral Large 3,conformal E[recall]>=95%,96.5,94.5,15/20,296/400,26.8,35.7,100/400
+Mistral Large 3,tolerance P(recall>=95%)>=90%,99.1,95.6,20/20,379/400,11.0,31.5,260/400
